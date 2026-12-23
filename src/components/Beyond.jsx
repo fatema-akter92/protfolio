@@ -8,7 +8,7 @@ const creativeInterests = [
     icon: Rocket,
     title: 'Astronauts & Human Spaceflight',
     image: '/interests/astronaut.jpg',
-    caption: 'NASA EVA · Bruce McCandless II (Wikimedia Commons)',
+    caption: 'NASA STS-116 · ISS Spacewalk over Earth (Wikimedia Commons)',
     description:
       'I am deeply fascinated by astronauts stepping beyond Earth’s atmosphere to explore the unknown. Human spaceflight shows how engineering, courage, and precision come together in extreme environments. Watching historic spacewalks inspires me to think bigger when solving complex technical challenges.'
   },
