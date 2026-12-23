@@ -1,0 +1,260 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ==========================================================================
+   Off-White & Light Cyan Editorial Design System
+   Exact structural rhythm of razib-miah.vercel.app, tuned to crisp
+   off-white + light cyan, zero AI-slop.
+   ========================================================================== */
+
+:root {
+  --bg: #f6fafa;
+  --bg-alt: #eef6f7;
+  --surface: #ffffff;
+  --surface-soft: #f0f8f9;
+  --ink: #0f2024;
+  --ink-2: #3d565c;
+  --ink-muted: #657f85;
+  --line: #d4e5e8;
+  --line-strong: #b2d1d7;
+  --cyan: #0891b2;
+  --cyan-deep: #0e7490;
+  --cyan-soft: #e0f4f7;
+  --cyan-bright: #67e8f9;
+  --cyan-glow: rgba(103, 232, 249, 0.16);
+  --accent-bg: #e8f6f8;
+  --shadow-sm: 0 1px 2px rgba(14, 58, 69, 0.04), 0 4px 14px rgba(14, 58, 69, 0.04);
+  --shadow-md: 0 2px 6px rgba(14, 58, 69, 0.05), 0 14px 36px rgba(14, 58, 69, 0.07);
+}
+
+.dark,
+[data-theme="dark"] {
+  --bg: #0b1417;
+  --bg-alt: #0f1b1f;
+  --surface: #122126;
+  --surface-soft: #16292f;
+  --ink: #ecf4f6;
+  --ink-2: #b4cbd0;
+  --ink-muted: #7f9ba1;
+  --line: #1f363d;
+  --line-strong: #2d4d57;
+  --cyan: #22d3ee;
+  --cyan-deep: #67e8f9;
+  --cyan-soft: #13313a;
+  --cyan-bright: #22d3ee;
+  --cyan-glow: rgba(34, 211, 238, 0.09);
+  --accent-bg: #132c33;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 18px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.35), 0 18px 40px rgba(0, 0, 0, 0.32);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: "Schibsted Grotesk", system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  ::selection {
+    background-color: var(--cyan-soft);
+    color: var(--cyan-deep);
+  }
+}
+
+/* Subtle architectural grid background (matches zip light theme) */
+.editorial-bg {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 82% 8%, rgba(103, 232, 249, 0.16), transparent 42%),
+    radial-gradient(circle at 12% 28%, rgba(8, 145, 178, 0.06), transparent 38%),
+    linear-gradient(to right, rgba(14, 116, 144, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(14, 116, 144, 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+}
+
+.dark .editorial-bg {
+  background-image:
+    radial-gradient(circle at 82% 8%, rgba(34, 211, 238, 0.09), transparent 42%),
+    radial-gradient(circle at 12% 28%, rgba(8, 145, 178, 0.06), transparent 38%),
+    linear-gradient(to right, rgba(103, 232, 249, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(103, 232, 249, 0.03) 1px, transparent 1px);
+}
+
+.font-serif-display {
+  font-family: "DM Serif Display", "Instrument Serif", Georgia, serif;
+}
+
+.font-serif-italic {
+  font-family: "Instrument Serif", "DM Serif Display", Georgia, serif;
+  font-style: italic;
+}
+
+.font-mono-meta {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.text-cyan-accent {
+  color: var(--cyan-deep);
+}
+
+.ed-card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.22s ease, box-shadow 0.22s ease, transform 0.22s ease;
+}
+
+.ed-card:hover {
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.ed-divider {
+  border-top: 1px solid var(--line);
+}
+
+/* Section header watermark ghost text (like razib-miah.vercel.app) */
+.sec-head {
+  position: relative;
+  margin-bottom: 2.75rem;
+}
+
+.sec-ghost {
+  position: absolute;
+  top: -1.6rem;
+  left: -0.25rem;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: clamp(3.75rem, 9vw, 6.5rem);
+  line-height: 1;
+  color: var(--cyan);
+  opacity: 0.075;
+  pointer-events: none;
+  user-select: none;
+  letter-spacing: -0.02em;
+}
+
+/* Live pulsing dot */
+@keyframes softPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.25); }
+}
+
+.status-dot {
+  animation: softPulse 2.4s ease-in-out infinite;
+}
+
+/* Hero orbital emblem animation (replaces portrait cleanly) */
+@keyframes slowOrbit {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.orbit-ring {
+  animation: slowOrbit 22s linear infinite;
+}
+
+/* Subtle packet flow animation for Hero Network Topology SVG */
+@keyframes packetFlow {
+  0% {
+    stroke-dashoffset: 28;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.net-flow {
+  stroke-dasharray: 4 10;
+  animation: packetFlow 1.8s linear infinite;
+}
+
+/* Caret blink for hero typed line */
+@keyframes blinkCaret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.typed-caret {
+  display: inline-block;
+  width: 2px;
+  height: 1.05em;
+  background-color: var(--cyan);
+  vertical-align: -0.15em;
+  margin-left: 3px;
+  animation: blinkCaret 1s steps(1) infinite;
+}
+
+/* Infinite horizontal skills marquee ticker */
+@keyframes tickerScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.ticker-wrap {
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  gap: 0.75rem;
+  animation: tickerScroll 34s linear infinite;
+}
+
+.ticker-wrap:hover .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Horizontal projects row scrollbar styling */
+.proj-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-strong) transparent;
+}
+
+.proj-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+
+.proj-scroll::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 99px;
+}
+
+@keyframes modalFade {
+  from { opacity: 0; transform: translateY(8px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.animate-modal {
+  animation: modalFade 0.2s ease-out;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line-strong);
+  border-radius: 99px;
+  border: 2px solid var(--bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan);
+}
