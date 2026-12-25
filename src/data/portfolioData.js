@@ -219,6 +219,17 @@ export const personalData = {
   achievements: [
     {
       code: "01",
+      title: "TechArenaX Vibe Coding Challenge — Season 01",
+      issuer: "TechArenaX · Team RAMK",
+      credentialId: "5th / 167 Teams · 91.64",
+      date: "2026",
+      category: "Competition",
+      details:
+        "Awarded Certificate of Participation for competing with Team RAMK in TechArenaX Vibe Coding Challenge – Season 01, securing 5th place among 167 participating teams with a 91.64/100 score.",
+      image: "/certificates/techarenax-participation.jpg"
+    },
+    {
+      code: "02",
       title: "Describe the Core Architectural Components of Azure",
       issuer: "Microsoft",
       credentialId: "Azure Fundamentals",
@@ -229,7 +240,7 @@ export const personalData = {
       image: "/certificates/microsoft-azure.jpg"
     },
     {
-      code: "02",
+      code: "03",
       title: "Python (Basic) — Certificate of Accomplishment",
       issuer: "HackerRank",
       credentialId: "ID: 1038603266E5",
@@ -240,7 +251,7 @@ export const personalData = {
       image: "/certificates/hackerrank-python-basic.png"
     },
     {
-      code: "03",
+      code: "04",
       title: "The Complete Machine Learning Roadmap",
       issuer: "Ostad",
       credentialId: "C43183",
@@ -251,7 +262,7 @@ export const personalData = {
       image: "/certificates/ostad-ml-roadmap.png"
     },
     {
-      code: "04",
+      code: "05",
       title: "AI/ML Engineering Career Jumpstart",
       issuer: "Ostad",
       credentialId: "C42430",
@@ -262,7 +273,7 @@ export const personalData = {
       image: "/certificates/ostad-aiml-jumpstart.png"
     },
     {
-      code: "05",
+      code: "06",
       title: "CSS (Basic) — Certificate of Accomplishment",
       issuer: "HackerRank",
       credentialId: "ID: 8CBA0F8F900D",
@@ -273,7 +284,7 @@ export const personalData = {
       image: "/certificates/hackerrank-css-basic.png"
     },
     {
-      code: "06",
+      code: "07",
       title: "Complete JavaScript (Score: 88%)",
       issuer: "KnowledgeGate",
       credentialId: "CERT-1779114382509-D1C3007F",
@@ -284,7 +295,7 @@ export const personalData = {
       image: "/certificates/knowledgegate-javascript.png"
     },
     {
-      code: "07",
+      code: "08",
       title: "Research Fundamentals Bootcamp: Turning Ideas into Research",
       issuer: "Research Wing, CSE & HiRL · Daffodil International University",
       credentialId: "ID: 232-15-635",
