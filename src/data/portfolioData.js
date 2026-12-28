@@ -232,6 +232,17 @@ export const personalData = {
     },
     {
       code: "02",
+      title: "Idea to Unicorn — International AI Builders Congress 2026",
+      issuer: "CloudCamp Bangladesh & Daffodil International University",
+      credentialId: "2nd of Top 10 · FinSphere AI",
+      date: "Dec 2026",
+      category: "Competition",
+      details:
+        "Awarded Certificate of Participation for Idea to Unicorn at the International AI Builders Congress 2026 (26 Dec 2026), where Team The Global Minima placed 2nd among Top 10 FinSphere AI projects.",
+      image: "/certificates/ai-builders-congress-cert.jpg"
+    },
+    {
+      code: "03",
       title: "Describe the Core Architectural Components of Azure",
       issuer: "Microsoft",
       credentialId: "Azure Fundamentals",
@@ -240,17 +251,6 @@ export const personalData = {
       details:
         "Completed Microsoft training covering Azure regions, availability zones, resource groups, virtual networks, and core cloud compute & storage architecture.",
       image: "/certificates/microsoft-azure.jpg"
-    },
-    {
-      code: "03",
-      title: "Python (Basic) — Certificate of Accomplishment",
-      issuer: "HackerRank",
-      credentialId: "ID: 1038603266E5",
-      date: "May 2026",
-      category: "Certification",
-      details:
-        "Passed the HackerRank Python (Basic) skill certification test covering scalar types, data structures, control flow, functions, and modular problem solving.",
-      image: "/certificates/hackerrank-python-basic.png"
     },
     {
       code: "04",
@@ -265,6 +265,17 @@ export const personalData = {
     },
     {
       code: "05",
+      title: "Python (Basic) — Certificate of Accomplishment",
+      issuer: "HackerRank",
+      credentialId: "ID: 1038603266E5",
+      date: "May 2026",
+      category: "Certification",
+      details:
+        "Passed the HackerRank Python (Basic) skill certification test covering scalar types, data structures, control flow, functions, and modular problem solving.",
+      image: "/certificates/hackerrank-python-basic.png"
+    },
+    {
+      code: "06",
       title: "AI/ML Engineering Career Jumpstart",
       issuer: "Ostad",
       credentialId: "C42430",
@@ -275,7 +286,7 @@ export const personalData = {
       image: "/certificates/ostad-aiml-jumpstart.png"
     },
     {
-      code: "06",
+      code: "07",
       title: "CSS (Basic) — Certificate of Accomplishment",
       issuer: "HackerRank",
       credentialId: "ID: 8CBA0F8F900D",
@@ -286,7 +297,7 @@ export const personalData = {
       image: "/certificates/hackerrank-css-basic.png"
     },
     {
-      code: "07",
+      code: "08",
       title: "Complete JavaScript (Score: 88%)",
       issuer: "KnowledgeGate",
       credentialId: "CERT-1779114382509-D1C3007F",
@@ -297,7 +308,7 @@ export const personalData = {
       image: "/certificates/knowledgegate-javascript.png"
     },
     {
-      code: "08",
+      code: "09",
       title: "Research Fundamentals Bootcamp: Turning Ideas into Research",
       issuer: "Research Wing, CSE & HiRL · Daffodil International University",
       credentialId: "ID: 232-15-635",
