@@ -109,6 +109,17 @@ export default function Achievements() {
                       <p className="text-sm text-[var(--ink-2)] leading-relaxed">
                         {item.project}
                       </p>
+                      {item.link && (
+                        <a
+                          href={item.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="inline-flex items-center gap-1 font-mono-meta text-[11px] text-cyan-accent underline underline-offset-2 hover:opacity-80"
+                        >
+                          Project: {item.link}
+                        </a>
+                      )}
                     </div>
 
                     <div className="flex items-center justify-between gap-2 pt-3 border-t border-[var(--line)]">
