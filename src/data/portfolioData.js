@@ -218,28 +218,6 @@ export const personalData = {
       image: "/certificates/techarenax-5th-place.jpg"
     }
   ],
-  hackathonMoments: [
-    {
-      title: "450 Finalist Teams Arena · DIU",
-      subtitle: "International AI Builders Congress 2026 · 6,260+ Participants",
-      image: "/certificates/ai-builders-arena.jpg"
-    },
-    {
-      title: "Main Stage · AI Builders Congress",
-      subtitle: "26 December 2026 · Daffodil International University",
-      image: "/certificates/ai-builders-stage.jpg"
-    },
-    {
-      title: "AI Builder Pass & Official Kit",
-      subtitle: "CloudCamp Bangladesh · FinSphere AI Finalist",
-      image: "/certificates/ai-builders-badge.jpg"
-    },
-    {
-      title: "Congress Swag, Stickers & Certificate",
-      subtitle: "Idea to Unicorn · Team The Global Minima",
-      image: "/certificates/ai-builders-swag.jpg"
-    }
-  ],
   achievements: [
     {
       code: "01",

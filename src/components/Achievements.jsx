@@ -4,20 +4,14 @@ import { personalData } from '../data/portfolioData';
 
 export default function Achievements() {
   const hackathons = personalData.hackathons || [];
-  const moments = personalData.hackathonMoments || [];
   const certs = personalData.achievements.filter((item) => item.image);
 
-  // Combine hackathons, event moments, and certs for unified lightbox navigation
+  // Combine hackathons and certs for unified lightbox navigation
   const allGalleryItems = [
     ...hackathons.map((h) => ({
       title: h.title,
       subtitle: `${h.team} · ${h.org}`,
       image: h.image
-    })),
-    ...moments.map((m) => ({
-      title: m.title,
-      subtitle: m.subtitle,
-      image: m.image
     })),
     ...certs.map((c) => ({
       title: c.title,
@@ -141,48 +135,6 @@ export default function Achievements() {
                 </button>
               ))}
             </div>
-
-            {/* Event Moments Strip */}
-            {moments.length > 0 && (
-              <div className="mt-6">
-                <p className="font-mono-meta text-[11px] uppercase tracking-[0.14em] text-[var(--ink-muted)] mb-3">
-                  Event Moments · International AI Builders Congress 2026
-                </p>
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                  {moments.map((m, idx) => (
-                    <button
-                      key={m.title}
-                      type="button"
-                      onClick={() => setLightboxIdx(hackathons.length + idx)}
-                      className="group ed-card rounded-2xl overflow-hidden text-left flex flex-col cursor-pointer"
-                    >
-                      <div className="relative aspect-[4/3] w-full overflow-hidden bg-[var(--surface-soft)]">
-                        <img
-                          src={m.image}
-                          alt={m.title}
-                          loading="lazy"
-                          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                        />
-                        <div className="absolute inset-0 bg-[#071316]/0 group-hover:bg-[#071316]/35 transition-colors flex items-center justify-center">
-                          <span className="opacity-0 group-hover:opacity-100 transition-opacity inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[var(--surface)] text-[var(--ink)] text-[11px] font-semibold shadow-sm">
-                            <Eye className="w-3 h-3 text-cyan-accent" />
-                            View
-                          </span>
-                        </div>
-                      </div>
-                      <div className="p-3">
-                        <p className="text-xs font-bold text-[var(--ink)] truncate group-hover:text-cyan-accent transition-colors">
-                          {m.title}
-                        </p>
-                        <p className="font-mono-meta text-[10px] text-[var(--ink-muted)] truncate mt-0.5">
-                          {m.subtitle}
-                        </p>
-                      </div>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            )}
           </div>
         )}
 
@@ -202,7 +154,7 @@ export default function Achievements() {
               <button
                 key={item.code}
                 type="button"
-                onClick={() => setLightboxIdx(hackathons.length + moments.length + idx)}
+                onClick={() => setLightboxIdx(hackathons.length + idx)}
                 className="group ed-card rounded-2xl overflow-hidden text-left flex flex-col cursor-pointer"
               >
                 <div className="relative aspect-[16/11] w-full overflow-hidden bg-[var(--surface-soft)] border-b border-[var(--line)]">
