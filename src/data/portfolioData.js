@@ -199,11 +199,11 @@ export const personalData = {
   hackathons: [
     {
       code: "H1",
-      badge: "2nd Place · Top 10 FinSphere AI",
-      title: "2nd Place (Top 10 in FinSphere AI) — International AI Builders Congress 2026",
+      badge: "2nd of Top 10 · 450 Finalists",
+      title: "2nd Place among Top 10 Projects — International AI Builders Congress 2026",
       team: "Team: The Global Minima",
       project:
-        "Bonik Bondhu — AI-powered SME Capital Engine · Top 10 among 450 finalist teams from 1,100+ teams (6,260+ participants)",
+        "Bonik Bondhu — AI-powered SME Capital Engine · Selected among 450 finalist teams (from 1,100+ teams & 6,260+ participants) and secured 2nd Place among the Top 10 projects in FinSphere AI.",
       org: "Organized by CloudCamp Bangladesh · DIU Smart City (Dec 26, 2026)",
       link: "https://lnkd.in/gyxf8Uig",
       image: "/certificates/ai-builders-congress-top10.jpg"
