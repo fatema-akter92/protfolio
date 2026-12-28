@@ -84,7 +84,7 @@ export default function Achievements() {
                   onClick={() => setLightboxIdx(idx)}
                   className="group ed-card rounded-3xl overflow-hidden text-left grid grid-cols-1 sm:grid-cols-12 cursor-pointer"
                 >
-                  <div className="sm:col-span-5 relative aspect-[4/3] bg-[var(--surface-soft)] overflow-hidden border-b sm:border-b-0 sm:border-r border-[var(--line)] flex items-center justify-center p-2">
+                  <div className="sm:col-span-5 relative aspect-[4/3] sm:aspect-auto sm:h-full bg-[var(--surface-soft)] overflow-hidden border-b sm:border-b-0 sm:border-r border-[var(--line)] flex items-center justify-center p-2.5">
                     <img
                       src={item.image}
                       alt={item.title}

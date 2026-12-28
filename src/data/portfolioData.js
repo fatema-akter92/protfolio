@@ -205,7 +205,6 @@ export const personalData = {
       project:
         "Bonik Bondhu — AI-powered SME Capital Engine · Selected among 450 finalist teams (from 1,100+ teams & 6,260+ participants) and secured 2nd Place among the Top 10 projects in FinSphere AI.",
       org: "Organized by CloudCamp Bangladesh · DIU Smart City (Dec 26, 2026)",
-      link: "https://lnkd.in/gyxf8Uig",
       image: "/certificates/ai-builders-congress-top10.jpg"
     },
     {
@@ -213,8 +212,9 @@ export const personalData = {
       badge: "5th Place / 167 Teams",
       title: "5th Place out of 167 Teams — TechArenaX Vibe Coding Challenge (Season 01)",
       team: "Team: RAMK",
-      project: "Overall Score: 91.64 / 100 · Debut National Competition",
-      org: "TechArenaX",
+      project:
+        "Overall Score: 91.64 / 100 · Debut National Competition · Turned an idea into a working prototype using AI-powered development tools through rapid iteration, collaboration, and problem-solving.",
+      org: "TechArenaX · Season 01 National Challenge",
       image: "/certificates/techarenax-5th-place.jpg"
     }
   ],
